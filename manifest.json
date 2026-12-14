@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "かぎプレ Office",
+  "version": "1.0.0",
+  "description": "公立千歳科学技術大学（科技大）ポータル上のPDF・画像・Word・Excel・PowerPoint添付リンクをダウンロードせずその場でプレビュー表示します。",
+  "permissions": ["declarativeNetRequest"],
+  "host_permissions": ["https://portal.mc.chitose.ac.jp/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://portal.mc.chitose.ac.jp/*"],
+      "js": [
+        "vendor/jszip.min.js",
+        "vendor/chart.umd.min.js",
+        "vendor/PptxViewJS.min.js",
+        "vendor/docx-preview.js",
+        "vendor/xlsx.full.min.js",
+        "content.js"
+      ],
+      "css": ["style.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_1",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}

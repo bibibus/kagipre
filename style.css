@@ -1,0 +1,166 @@
+.pav-toggle-btn {
+  margin-left: 8px;
+  padding: 2px 10px;
+  font-size: 12px;
+  font-family: inherit;
+  border: 1px solid #b8b8b8;
+  background: #ffffff;
+  color: #444444;
+  cursor: pointer;
+  border-radius: 3px;
+  vertical-align: middle;
+}
+
+.pav-toggle-btn:hover {
+  background: #eef4fa;
+  border-color: #8fa9c4;
+}
+
+.pav-toggle-btn:active {
+  background: #dde8f2;
+}
+
+.pav-preview-wrap {
+  margin: 6px 0 14px 0;
+  border: 1px solid #d5dde5;
+  border-radius: 3px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.pav-preview-label {
+  padding: 4px 10px;
+  font-size: 12px;
+  color: #5a6b7d;
+  background: #f2f5f8;
+  border-bottom: 1px solid #d5dde5;
+}
+
+.pav-preview {
+  display: block;
+  border: none;
+}
+
+.pav-preview-image {
+  max-width: 700px;
+  max-height: 700px;
+}
+
+.pav-preview-pdf {
+  width: 100%;
+  max-width: 900px;
+  height: 650px;
+}
+
+.pav-preview-text {
+  max-width: 900px;
+  max-height: 500px;
+  overflow: auto;
+  margin: 0;
+  padding: 10px 12px;
+  font-family: "Consolas", "Menlo", monospace;
+  font-size: 13px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: #333333;
+}
+
+.pav-preview-docx {
+  max-width: 900px;
+  max-height: 700px;
+  overflow: auto;
+  padding: 12px;
+  background: #ffffff;
+  color: #222222;
+}
+
+.pav-preview-xlsx {
+  max-width: 900px;
+  max-height: 500px;
+  overflow: auto;
+  padding: 10px;
+}
+
+.pav-preview-xlsx table {
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.pav-preview-xlsx table td,
+.pav-preview-xlsx table th {
+  border: 1px solid #d5dde5;
+  padding: 3px 8px;
+  white-space: nowrap;
+}
+
+.pav-preview-pptx {
+  max-width: 900px;
+  max-height: 700px;
+  overflow: auto;
+  padding: 10px;
+}
+
+.pav-pptx-slide {
+  border: 1px solid #d5dde5;
+  border-radius: 3px;
+  margin-bottom: 10px;
+}
+
+.pav-pptx-slide-title {
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #5a6b7d;
+  background: #f2f5f8;
+  border-bottom: 1px solid #d5dde5;
+}
+
+.pav-pptx-slide-body {
+  padding: 10px 12px;
+  font-size: 13px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: #333333;
+}
+
+.pav-pptx-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.pav-pptx-nav button {
+  padding: 2px 10px;
+  font-size: 12px;
+  border: 1px solid #b8b8b8;
+  background: #ffffff;
+  color: #444444;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.pav-pptx-nav button:hover {
+  background: #eef4fa;
+  border-color: #8fa9c4;
+}
+
+.pav-pptx-status {
+  font-size: 12px;
+  color: #5a6b7d;
+}
+
+.pav-pptx-canvas {
+  max-width: 100%;
+  border: 1px solid #d5dde5;
+}
+
+.pav-pptx-fallback-note {
+  font-size: 12px;
+  color: #a06a2c;
+  background: #fdf3e3;
+  border: 1px solid #f0d9b5;
+  border-radius: 3px;
+  padding: 6px 10px;
+  margin-bottom: 10px;
+}
